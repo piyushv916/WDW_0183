@@ -7,35 +7,35 @@
 </head>
 <body>
 
-<h1 align="center">Student Registration Form</h1></center>
+<h1 style="text-align: center;">Student Registration Form</h1>
 
 <form action="#" method="post">
 
 <label for="name">Full Name:</label>
-<input type="text" id="name" placeholder="Enter your full name" required>
+<input type="text" id="name" name="name" placeholder="Enter your full name" required>
 <br><br>
 
 <label for="email">Email:</label>
-<input type="email" id="email" placeholder="Enter valid email address" required>
+<input type="email" id="email" name="email" placeholder="Enter valid email address" required>
 <br><br>
 
 <label for="password">Password:</label>
-<input type="password" id="password" placeholder="Enter password" required>
+<input type="password" id="password" name="password" placeholder="Enter password" required>
 <br><br>
 
-<label>Gender:</label>
-<input type="radio" id="male" name="gender" required>
+<span>Gender:</span>
+<input type="radio" id="male" name="gender" value="male" required>
 <label for="male">Male</label>
 
-<input type="radio" id="female" name="gender">
+<input type="radio" id="female" name="gender" value="female">
 <label for="female">Female</label>
 
-<input type="radio" id="other" name="gender">
+<input type="radio" id="other" name="gender" value="other">
 <label for="other">Other</label>
 <br><br>
 
 <label for="course">Course:</label>
-<select id="course" required>
+<select id="course" name="course" required>
     <option value="">-- Select Course --</option>
     <option value="btech">B.Tech</option>
     <option value="bca">BCA</option>
@@ -46,12 +46,12 @@
 <br><br>
 
 <label for="phone">Contact No:</label>
-<input type="tel" id="phone" placeholder="Enter phone number" required>
+<input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
 <br><br>
 
 <label for="address">Address:</label>
 <br>
-<textarea id="address" rows="5" cols="50" placeholder="Enter your address"></textarea>
+<textarea id="address" name="address" rows="5" cols="50" placeholder="Enter your address"></textarea>
 <br><br>
 
 <input type="submit" value="Register">
@@ -61,9 +61,9 @@
 
 <hr>
 
-<center>
+<div style="text-align: center;">
     <p>&copy; 2025 Student Registration Portal</p>
-</center>
+</div>
 
 </body>
 </html>
